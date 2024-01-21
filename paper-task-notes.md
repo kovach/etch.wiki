@@ -42,6 +42,10 @@ stream being computed is an iterated product.
 see:
 https://leanprover.zulipchat.com/#narrow/stream/270676-lean4/topic/constructor.20reuse.20across.20types/near/416949428
 
+# [3] implement an (adaptive) radix trie 
+for String or ByteArray data
+
+https://db.in.tum.de/~leis/papers/ART.pdf
 # [4] write the paper
 contributions, outline, motivating example, the rest
 
