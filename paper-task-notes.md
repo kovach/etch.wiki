@@ -42,7 +42,7 @@ stream being computed is an iterated product.
 see:
 https://leanprover.zulipchat.com/#narrow/stream/270676-lean4/topic/constructor.20reuse.20across.20types/near/416949428
 
-# [3] write the paper
+# [4] write the paper
 contributions, outline, motivating example, the rest
 
 ## motivating example
