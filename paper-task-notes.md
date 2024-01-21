@@ -11,8 +11,9 @@ implement toStream for array + binary search for seek
 - implemant the (min, +) semiring, the (adjacency matrix * shortest path vector) computation, and iterate that for SSSP/all-pairs SP
 - ...
 
-# [2] rank-polymorphic multiply
+# [2] rank-polymorphic multiply (and contract)
 we want to be able to write `a * b`, even when `a` and `b` have differing shape.
+(check out how annoying the current matrix multiply example is)
 
 if you're familiar with the old code, see ShapeInference for one approach
 
@@ -33,6 +34,12 @@ reimplement this but in a way that maintains a zipper to suspend the traversal:
 
 profile and compare to "iterate + locate" strategy, index/value array traversal
 
+# [3] big example
+- ray tracer?
+- something resembling instance search?
+- full relational interface to a number of collection data types?
+- any tactics we could optimize?
+
 # [3] unbox tuples
 We probably need a way to automatically uncurry (via Lean LCNF manipulation?)
 the `fold.go` function so that nested tuples are non constructed when the
@@ -45,9 +52,21 @@ https://leanprover.zulipchat.com/#narrow/stream/270676-lean4/topic/constructor.2
 # [3] implement an (adaptive) radix trie 
 for String or ByteArray data
 
+# verification
+- option 1: rewrite existing formalism using Bool instead of Prop (I think I'm in favor of this for simplicity)
+- option 2: show that new situation evaluates equivalently to existing ones
+  - task: sketch out how this would look
 https://db.in.tum.de/~leis/papers/ART.pdf
+
 # [4] write the paper
 contributions, outline, motivating example, the rest
 
 ## motivating example
 maybe a database-style query is good enough
+
+# [4] implement in another language
+putting this last because we need to flesh out the story of the paper and the motivating examples before we can make a clear plan about what features we need; we want to be totally clear about this before we start spending programming time on a second implementation.
+
+once the paper story is totally clear, we (I think likely) will not need a second implementation for the paper, although I think it might be good for other reasons.
+
+Rust and Koka both seem like potentially compelling alternatives to Lean.
