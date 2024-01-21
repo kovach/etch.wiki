@@ -6,6 +6,9 @@ make sure you can profile the output code! you probably need it to spot when som
 # [1] binary search
 implement toStream for array + binary search for seek
 
+# [1] other key types
+combinators are generic, but we need to test other key types besides Nat; at least String. we could test performance with `deriving Ord`
+
 # [2] sparse benchmarks
 - implement a test case for product of random sparse matrices
 - implemant the (min, +) semiring, the (adjacency matrix * shortest path vector) computation, and iterate that for SSSP/all-pairs SP
