@@ -84,6 +84,9 @@ stream being computed is an iterated product.
 alternatively, one structure with multiple fields performs better than an iterated `Prod`,
 so maybe a macro approach to transform `a ∗ b ∗ c ∗ d` into a stream with a bespoke structure might be possible (kyle?).
 
+# [1] `USize`
+check usize vs small nat performance
+
 # [2] macro dsl
 alternative to writing `eval/stream` and 
 
@@ -100,6 +103,9 @@ we could comment one line, rebuild Lean, see
 for String or ByteArray data
 
 https://db.in.tum.de/~leis/papers/ART.pdf
+
+# [2] example from J?
+compare/contrast to some one-liners written in J
 
 # [4] implement in another language
 putting this last because we need to flesh out the story of the paper and the motivating examples before we can make a clear plan about what features we need in the library; we want to prioritize these before we start spending programming time on a second implementation.
