@@ -59,6 +59,7 @@ profile and compare to "iterate + locate" strategy, index/value array traversal
 # [3] bigger motivating example
 - some relational query involving filter/map/join could be enough
 
+- probabilistic inference? (scott: give example)
 - ray tracer?
 - something resembling instance search?
 - full relational interface to a number of collection data types?
