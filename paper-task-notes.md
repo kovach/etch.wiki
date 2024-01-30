@@ -67,6 +67,8 @@ starting point: reimplement the following, but in a way that maintains a zipper 
 
 profile and compare to "iterate + locate" strategy (traverse one data structure and call `find?` on another), index/value array traversal (asymptotic speedup/constant speedup)
 
+# [2] implement add
+
 # [3] bigger motivating example
 - some relational query involving filter/map/join could be enough
 
