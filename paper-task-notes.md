@@ -112,6 +112,10 @@ https://db.in.tum.de/~leis/papers/ART.pdf
 # [2] example from J?
 compare/contrast to some one-liners written in J
 
+# [2] saturating add optimization
+- example
+- implement short-circuit or for contraction
+
 # [4] implement in another language
 putting this last because we need to flesh out the story of the paper and the motivating examples before we can make a clear plan about what features we need in the library; we want to prioritize these before we start spending programming time on a second implementation.
 
