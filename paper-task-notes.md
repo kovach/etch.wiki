@@ -1,5 +1,7 @@
 [n] is estimated task complexity
 
+these are ordered roughly by importance
+
 # [4] write the paper (scott to start)
 contributions, outline, motivating example, the rest
 
@@ -37,6 +39,15 @@ we want to be able to write `a * b`, even when `a` and `b` have differing shape.
 (check out how annoying the current matrix multiply example is)
 
 if you're familiar with the old code, see ShapeInference for one approach
+
+# [3] verification
+- option 1: rewrite existing formalism using Bool instead of Prop (I think I'm in favor of this for simplicity)
+- option 2: show that new situation evaluates equivalently to existing ones
+  - task: sketch out how this would look
+
+- specify container type as associative array
+- prove correctness of containers we use in benchmarks
+- talk about compositionality
 
 # [2] RBNode traversal
 implement toStream for RBNode.
@@ -90,18 +101,7 @@ for String or ByteArray data
 
 https://db.in.tum.de/~leis/papers/ART.pdf
 
-# [3] verification
-- option 1: rewrite existing formalism using Bool instead of Prop (I think I'm in favor of this for simplicity)
-- option 2: show that new situation evaluates equivalently to existing ones
-  - task: sketch out how this would look
-
-- specify container type as associative array
-- prove correctness of containers we use in benchmarks
-- talk about compositionality
-
 # [4] implement in another language
-putting this last because we need to flesh out the story of the paper and the motivating examples before we can make a clear plan about what features we need; we want to be totally clear about this before we start spending programming time on a second implementation.
-
-once the paper story is totally clear, we (I think likely) will not need a second implementation for the paper, although I think it might be good for other reasons.
+putting this last because we need to flesh out the story of the paper and the motivating examples before we can make a clear plan about what features we need in the library; we want to prioritize these before we start spending programming time on a second implementation.
 
 Rust and Koka both seem like potentially compelling alternatives to Lean.
