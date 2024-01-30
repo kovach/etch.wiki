@@ -34,7 +34,7 @@ does Lean offer something like this?
 - can we construct any interesting Lean-related graphs and compute something?
 - ...
 
-# [2] rank-polymorphic multiply (and contract)
+# [2] rank-polymorphic multiply (and contract) (scott)
 we want to be able to write `a * b`, even when `a` and `b` have differing shape.
 (check out how annoying the current matrix multiply example is)
 
