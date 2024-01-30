@@ -4,14 +4,19 @@
 make sure you can profile the output code! you probably need it to spot when something isn't being inlined
 
 # [1] binary search
-implement toStream for array + binary search for seek
+currently we can traverse an array as a stream by incrementing the position (`ofArrayPair`).
+
+task: implement `ToStream` for arrays but perform binary search within `seek`
 
 # [1] other key types
-combinators are generic, but we need to test other key types besides Nat; at least String. we could test performance with `deriving Ord`
+combinators are generic, but we need to test other key types besides Nat; at least String. 
+
+for an arbitrary inductive type, we could test performance with `deriving Ord`
 
 # [2] sparse benchmarks
 - implement a test case for product of random sparse matrices
 - implemant the (min, +) semiring, the (adjacency matrix * shortest path vector) computation, and iterate that for SSSP/all-pairs SP
+- can we construct any interesting Lean-related graphs and compute something?
 - ...
 
 # [2] rank-polymorphic multiply (and contract)
@@ -21,8 +26,9 @@ we want to be able to write `a * b`, even when `a` and `b` have differing shape.
 if you're familiar with the old code, see ShapeInference for one approach
 
 # [2] RBNode traversal
-need to implement toStream for RBNode.
-reimplement this but in a way that maintains a zipper to suspend the traversal:
+implement toStream for RBNode.
+
+starting point: reimplement the following, but in a way that maintains a zipper to suspend the traversal:
 
 ```
 /-- `upperBound? cut` retrieves the smallest entry greater than or equal to `cut`, if it exists. -/
@@ -36,6 +42,9 @@ reimplement this but in a way that maintains a zipper to suspend the traversal:
 ```
 
 profile and compare to "iterate + locate" strategy, index/value array traversal
+
+# [2] parallelize the outer loop
+- write something that uses tasks for simple parallelism
 
 # [3] big example
 - ray tracer?
