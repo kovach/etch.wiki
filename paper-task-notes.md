@@ -65,7 +65,7 @@ starting point: reimplement the following, but in a way that maintains a zipper 
     | .eq => some y
 ```
 
-profile and compare to "iterate + locate" strategy, index/value array traversal
+profile and compare to "iterate + locate" strategy (traverse one data structure and call `find?` on another), index/value array traversal (asymptotic speedup/constant speedup)
 
 # [3] bigger motivating example
 - some relational query involving filter/map/join could be enough
