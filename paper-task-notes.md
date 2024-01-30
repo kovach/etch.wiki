@@ -88,11 +88,16 @@ we could comment one line, rebuild Lean, see
 # [3] implement an (adaptive) radix trie 
 for String or ByteArray data
 
-# verification
+https://db.in.tum.de/~leis/papers/ART.pdf
+
+# [3] verification
 - option 1: rewrite existing formalism using Bool instead of Prop (I think I'm in favor of this for simplicity)
 - option 2: show that new situation evaluates equivalently to existing ones
   - task: sketch out how this would look
-https://db.in.tum.de/~leis/papers/ART.pdf
+
+- specify container type as associative array
+- prove correctness of containers we use in benchmarks
+- talk about compositionality
 
 # [4] implement in another language
 putting this last because we need to flesh out the story of the paper and the motivating examples before we can make a clear plan about what features we need; we want to be totally clear about this before we start spending programming time on a second implementation.
