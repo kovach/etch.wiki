@@ -40,7 +40,7 @@ we want to be able to write `a * b`, even when `a` and `b` have differing shape.
 
 if you're familiar with the old code, see ShapeInference for one approach
 
-# [3] verification
+# [3] verification (praneeth)
 - option 1: rewrite existing formalism using Bool instead of Prop (I think I'm in favor of this for simplicity)
 - option 2: show that new situation evaluates equivalently to existing ones
   - task: sketch out how this would look
@@ -49,7 +49,7 @@ if you're familiar with the old code, see ShapeInference for one approach
 - prove correctness of containers we use in benchmarks
 - talk about compositionality
 
-# [2] RBNode traversal
+# [2] RBNode traversal (praneeth)
 implement toStream for RBNode.
 
 starting point: reimplement the following, but in a way that maintains a zipper to suspend the traversal:
