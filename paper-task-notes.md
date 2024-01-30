@@ -13,6 +13,10 @@ combinators are generic, but we need to test other key types besides Nat; at lea
 
 for an arbitrary inductive type, we could test performance with `deriving Ord`
 
+# [2] repeatable benchmarks (scott)
+- implement a benchmarking script
+- plots
+
 # [2] sparse benchmarks
 - implement a test case for product of random sparse matrices
 - implemant the (min, +) semiring, the (adjacency matrix * shortest path vector) computation, and iterate that for SSSP/all-pairs SP
