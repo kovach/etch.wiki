@@ -101,6 +101,9 @@ we could comment one line, rebuild Lean, see
 # [2] parallelize the outer loop
 - write something that uses tasks for simple parallelism
 
+# [2.5] vectorization?
+maybe the ray tracer example
+
 # [3] implement an (adaptive) radix trie 
 for String or ByteArray data
 
