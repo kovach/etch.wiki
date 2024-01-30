@@ -1,5 +1,8 @@
 [n] is estimated task complexity
 
+# [4] write the paper (scott to start)
+contributions, outline, motivating example, the rest
+
 # [0] profiling
 make sure you can profile the output code! you probably need it to spot when something isn't being inlined
 
@@ -16,6 +19,12 @@ for an arbitrary inductive type, we could test performance with `deriving Ord`
 # [2] repeatable benchmarks (scott)
 - implement a benchmarking script
 - plots
+
+# [0] question:
+in classic Stream fusion, each operation is defined as `ofStream [stream op] toStream`,
+and successive `toStream ∘ ofStream = id` pairs are eliminated by the compiler.
+
+does Lean offer something like this?
 
 # [2] sparse benchmarks
 - implement a test case for product of random sparse matrices
@@ -47,10 +56,9 @@ starting point: reimplement the following, but in a way that maintains a zipper 
 
 profile and compare to "iterate + locate" strategy, index/value array traversal
 
-# [2] parallelize the outer loop
-- write something that uses tasks for simple parallelism
+# [3] bigger motivating example
+- some relational query involving filter/map/join could be enough
 
-# [3] big example
 - ray tracer?
 - something resembling instance search?
 - full relational interface to a number of collection data types?
@@ -61,9 +69,20 @@ We probably need a way to automatically uncurry (via Lean LCNF manipulation?)
 the `fold.go` function so that nested tuples are non constructed when the
 stream being computed is an iterated product.
 
+alternatively, one structure with multiple fields performs better than an iterated `Prod`,
+so maybe a macro approach to transform `a ∗ b ∗ c ∗ d` into a stream with a bespoke structure might be possible (kyle?).
+
+# [2] macro dsl
+alternative to writing `eval/stream` and 
+
 # [2] investigate more aggressive constructor reuse
 see:
 https://leanprover.zulipchat.com/#narrow/stream/270676-lean4/topic/constructor.20reuse.20across.20types/near/416949428
+
+we could comment one line, rebuild Lean, see 
+
+# [2] parallelize the outer loop
+- write something that uses tasks for simple parallelism
 
 # [3] implement an (adaptive) radix trie 
 for String or ByteArray data
@@ -73,12 +92,6 @@ for String or ByteArray data
 - option 2: show that new situation evaluates equivalently to existing ones
   - task: sketch out how this would look
 https://db.in.tum.de/~leis/papers/ART.pdf
-
-# [4] write the paper
-contributions, outline, motivating example, the rest
-
-## motivating example
-maybe a database-style query is good enough
 
 # [4] implement in another language
 putting this last because we need to flesh out the story of the paper and the motivating examples before we can make a clear plan about what features we need; we want to be totally clear about this before we start spending programming time on a second implementation.
