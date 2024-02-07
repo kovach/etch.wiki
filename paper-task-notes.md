@@ -3,7 +3,12 @@
 these are ordered roughly by importance
 
 # [4] write the paper (scott to start)
-contributions, outline, motivating example, the rest
+- contributions, 
+- stream fusion -> container fusion outline [done]
+- outline/overview [scott next: demo expressions to support elaborator work]
+- big motivating example,
+- related work [scott next, then fred]
+- the rest
 
 # [0] profiling
 make sure you can profile the output code! you probably need it to spot when something isn't being inlined
@@ -13,12 +18,12 @@ currently we can traverse an array as a stream by incrementing the position (`of
 
 task: implement `ToStream` for arrays but perform binary search within `seek`
 
-# [1] other key types
+# [1] other key types [scott soon]
 combinators are generic, but we need to test other key types besides Nat; at least String. 
 
 for an arbitrary inductive type, we could test performance with `deriving Ord`
 
-# [2] repeatable benchmarks (scott)
+# [2] repeatable benchmarks (scott later)
 - implement a benchmarking script
 - plots
 
@@ -28,13 +33,15 @@ and successive `toStream ∘ ofStream = id` pairs are eliminated by the compiler
 
 does Lean offer something like this?
 
+A: i think no
+
 # [2] sparse benchmarks
 - implement a test case for product of random sparse matrices
 - implemant the (min, +) semiring, the (adjacency matrix * shortest path vector) computation, and iterate that for SSSP/all-pairs SP
 - can we construct any interesting Lean-related graphs and compute something?
 - ...
 
-# [2] rank-polymorphic multiply (and contract) (scott)
+# [2] rank-polymorphic multiply (and contract) (scott/kyle)
 we want to be able to write `a * b`, even when `a` and `b` have differing shape.
 (check out how annoying the current matrix multiply example is)
 
