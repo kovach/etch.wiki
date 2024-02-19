@@ -39,8 +39,6 @@ see upperBound function in traversals.lean
 
 profile and compare to "iterate + locate" strategy (traverse one data structure and call `find?` on another), index/value array traversal (asymptotic speedup/constant speedup)
 
-# [2] implement stream add
-
 # [3] state tuple allocation issue
 
 need to have: at least one example where we (by hand or otherwise) compile an example without allocation
@@ -52,6 +50,21 @@ the code generator is too wild to ensure that the state tuple is `reset` properl
 https://leanprover.zulipchat.com/#narrow/stream/270676-lean4/topic/constructor.20reuse.20across.20types/near/416949428
 
 scott recompiled lean; hasn't tested yet
+
+# [1] nested sum syntax
+
+`sum i,j: foo`
+
+# [2] implement projection?
+
+(complement of contraction) sum over all attributes not named:
+
+```
+t : (a -> b -> c -> d) 
+pi a: t = sum b: sum c: t 
+```
+
+# [2] implement stream add
 
 # [2] parallelize the outer loop
 - write something that uses tasks for simple parallelism
