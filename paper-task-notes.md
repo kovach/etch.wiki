@@ -11,6 +11,11 @@ implement `ToStream` for arrays but perform binary search within `seek`
 - implement a benchmarking script
 - plots
 
+# [2] memo (scott probably)
+investigate what memo is actually doing
+
+argue that memo is sufficient for all contraction orders
+
 # [2] graph example (scott)
 - demonstrate semiring generality power: implemant the (min, +) semiring, the (adjacency matrix * shortest path vector) computation, and iterate that for SSSP/all-pairs SP
 
