@@ -43,8 +43,12 @@ profile and compare to "iterate + locate" strategy (traverse one data structure 
 
 # [3] state tuple allocation issue
 
-# [2] investigate more aggressive constructor reuse
-see:
+need to have: at least one example where we (by hand or otherwise) compile an example without allocation
+
+very nice to have: a working pipeline in lean with no allocation
+
+the code generator is too wild to ensure that the state tuple is `reset` properly.
+
 https://leanprover.zulipchat.com/#narrow/stream/270676-lean4/topic/constructor.20reuse.20across.20types/near/416949428
 
 scott recompiled lean; hasn't tested yet
