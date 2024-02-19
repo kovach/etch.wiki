@@ -16,6 +16,7 @@ implement `ToStream` for arrays but perform binary search within `seek`
 
 # [2] rank-polymorphic multiply (and contract)
 need to have: index labeling notation for both data structures and functions
+
 very nice to have: avoid redundancy of labeling every factor with its shape
   - macro?
   - convince `Expand` to function as a Coe
