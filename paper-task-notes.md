@@ -7,7 +7,7 @@ nice to have.
 
 implement `ToStream` for arrays but perform binary search within `seek`
 
-# [2] repeatable benchmarks (scott later)
+# [2] repeatable benchmarks
 - implement a benchmarking script
 - plots
 
