@@ -18,7 +18,8 @@ implement `ToStream` for arrays but perform binary search within `seek`
 need to have: index labeling notation for both data structures and functions
 
 very nice to have: avoid redundancy of labeling every factor with its shape
-  - macro?
+  - elaborator?
+  - macro sufficient?
   - convince `Expand` to function as a Coe
 
 # [3] verification (praneeth)
