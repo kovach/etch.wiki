@@ -1,5 +1,8 @@
 - toStream for RBNode; high pri
-- implement `imap` using an order-preserving equiv instance (hwo to spell that?) and nice notation?
+- compilation reduction example
+- update paper notation
+- section two examples
+- reimplement `SparseArray.linearToStream` using imap/map? (simplify proofs?)
 - benchmarking script + plots
 - investigate what memo is actually doing; argue that memo is sufficient for all contraction orders
 - demonstrate semiring generality power: implemant the (min, +) semiring, then (min,+) * path sets; then iterate matrix product for shortest path
